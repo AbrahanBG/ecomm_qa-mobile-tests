@@ -1,0 +1,7 @@
+{
+  "platformName": "Android",
+  "appium:deviceName": "emulator-5554",
+  "appium:automationName": "UiAutomator2",
+  "appium:app": "./apps/app-debug.apk",
+  "appium:noReset": true
+}

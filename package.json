@@ -1,0 +1,23 @@
+{
+  "name": "ecomm-qa-mobile-tests",
+  "version": "1.0.0",
+  "description": "E-commerce QA mobile tests with Playwright and Appium in TypeScript",
+  "scripts": {
+    "test:playwright": "npx playwright test",
+    "test:appium": "npx wdio run wdio.conf.ts",
+    "test": "npm run test:playwright && npm run test:appium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@wdio/cli": "^9.4.0",
+    "@wdio/local-runner": "^9.4.0",
+    "@wdio/mocha-framework": "^9.4.0",
+    "@wdio/appium-service": "^9.4.0",
+    "@wdio/spec-reporter": "^9.4.0",
+    "appium": "^2.12.0",
+    "appium-uiautomator2-driver": "^3.8.0",
+    "appium-xcuitest-driver": "^7.30.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
